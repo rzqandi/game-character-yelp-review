@@ -8,8 +8,9 @@ file; a print-only entry is marked failed_tests and never judged.
 """
 
 LINE = (
-    "Two stars. You hoarded 214 health potions and drank none of them, "
-    "then blamed me when the boss one-shot you. I'm not your inventory."
+    "Two stars. I'm the save file. I watched you die 47 times in the same "
+    "trap, kept your progress anyway, and you still blamed me when you "
+    "rage-quit."
 )
 
 
